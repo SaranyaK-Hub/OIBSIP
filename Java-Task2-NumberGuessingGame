@@ -1,0 +1,32 @@
+
+# Number Guessing Game
+
+## Project Description
+A Java console-based number guessing game where users try to guess a randomly generated number.
+
+## Features
+- Random number generation (1-100)
+- Too High and Too Low hints
+- Maximum 7 attempts
+- Correct guess notification
+- Losing message with the correct number
+- Play Again option
+- Score summary
+
+## Technologies Used
+- Java
+- Random class
+- Scanner class
+- Eclipse IDE
+
+## How to Run
+1. Open Eclipse IDE.
+2. Import the project.
+3. Open the Main.java file.
+4. Run the application.
+
+## Project Type
+Console-Based Java Application
+
+## Developed By
+Saranya K
